@@ -1,0 +1,18 @@
+﻿<UserControl x:Class="Qgame.Views.PlayView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Border Style="{StaticResource Card}">
+        <StackPanel>
+            <TextBlock Text="Spela quiz" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,12"/>
+            <TextBlock Text="(Här kommer frågan att visas)" Margin="0,0,0,12"/>
+
+            <StackPanel>
+                <RadioButton Content="Svar 1" GroupName="Answers" Margin="0,4,0,4"/>
+                <RadioButton Content="Svar 2" GroupName="Answers" Margin="0,4,0,4"/>
+                <RadioButton Content="Svar 3" GroupName="Answers" Margin="0,4,0,4"/>
+            </StackPanel>
+
+            <Button Content="Svara" Width="120" Margin="0,12,0,0"/>
+        </StackPanel>
+    </Border>
+</UserControl>
